@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --sand: #F5F2EA;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--sand);
+  font-feature-settings: "ss01";
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ---------- Cinematic film-grain overlay, sits above everything, ignores clicks ---------- */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Signature italic display line ---------- */
+.signature-line {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.hairline {
+  height: 1px;
+  background: #DDD5C0;
+}
+
+/* Flanking-hairline eyebrow, like boutique-hotel signage */
+.eyebrow-flanked {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  justify-content: center;
+}
+.eyebrow-flanked .hairline { flex: 1; max-width: 3.5rem; }
+
+/* ---------- Reveal-on-scroll ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1), transform 0.9s cubic-bezier(0.22,1,0.36,1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- Focus states ---------- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2E4635;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- Nav link underline ---------- */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 1px;
+  background: #2E4635;
+  transition: width 0.4s cubic-bezier(0.22,1,0.36,1);
+}
+.nav-link:hover::after,
+.nav-link[aria-current="page"]::after {
+  width: 100%;
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #2E4635;
+  color: #F5F2EA;
+  padding: 0.9rem 1.9rem;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: background 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 8px 24px -10px rgba(46, 70, 53, 0.55);
+}
+.btn-primary:hover {
+  background: #1F3226;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: #2E4635;
+  padding: 0.9rem 1.9rem;
+  border-radius: 999px;
+  border: 1px solid #2E4635;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.btn-secondary:hover {
+  background: #2E4635;
+  color: #F5F2EA;
+}
+
+/* ---------- Mobile nav ---------- */
+#mobile-menu {
+  transition: max-height 0.5s cubic-bezier(0.22,1,0.36,1), opacity 0.4s ease;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+#mobile-menu.open {
+  max-height: 32rem;
+  opacity: 1;
+}
+
+/* ================= CINEMATIC / HOSPITALITY SYSTEM ================= */
+
+/* Ambient glow blobs — warm "candlelight" and cool "sage" depth, used behind hero content */
+.glow-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  pointer-events: none;
+}
+@media (min-width: 768px) {
+  .glow-blob { filter: blur(100px); }
+}
+
+/* Full-bleed cinematic scene wrapper: layered gradient "sky", used on hero + section backdrops */
+.scene {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.scene-vignette::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 50% 0%, transparent 40%, rgba(31,50,38,0.18) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Dark cinematic scene (forest wash), used for immersive statement sections */
+.scene-dark {
+  background:
+    radial-gradient(80% 60% at 15% 10%, rgba(151,169,140,0.35) 0%, transparent 60%),
+    radial-gradient(70% 55% at 90% 100%, rgba(176,137,104,0.28) 0%, transparent 60%),
+    linear-gradient(160deg, #1F3226 0%, #2E4635 55%, #24392C 100%);
+}
+
+/* Light cinematic scene (sand wash with warm glow), used for the homepage hero */
+.scene-light {
+  background:
+    radial-gradient(65% 55% at 82% 8%, rgba(176,137,104,0.30) 0%, transparent 60%),
+    radial-gradient(60% 50% at 8% 85%, rgba(151,169,140,0.30) 0%, transparent 60%),
+    linear-gradient(180deg, #F8F5EE 0%, #F1ECDF 100%);
+}
+
+/* Arch frame — the hospitality signature: a boutique-retreat doorway silhouette around embedded artwork */
+.arch-frame {
+  position: relative;
+  padding: 0.6rem;
+  background: linear-gradient(160deg, rgba(176,137,104,0.55), rgba(46,70,53,0.4));
+  border-radius: 999px 999px 18px 18px;
+  box-shadow: 0 30px 60px -25px rgba(31,50,38,0.45);
+}
+.arch-frame__inner {
+  border-radius: 999px 999px 14px 14px;
+  overflow: hidden;
+  background: #ECE5D3;
+}
+.arch-frame__inner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Plaque caption beneath an arch frame, like a gallery or hotel signage label */
+.plaque {
+  text-align: center;
+  margin-top: 1.25rem;
+}
+
+/* Botanical sprig divider (original line-art, not photographic) */
+.sprig {
+  color: #97A98C;
+  opacity: 0.8;
+}
+
+/* Logo image: blends cleanly onto any background */
+.logo-mark {
+  mix-blend-mode: multiply;
+}
+.scene-dark .logo-mark,
+.on-dark .logo-mark {
+  mix-blend-mode: screen;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+
+/* Watermark logo, large & faint, used as a printed-linen backdrop texture */
+.logo-watermark {
+  position: absolute;
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* Journey stepper connecting line (hospitality-map feel) */
+.stepper-line {
+  position: absolute;
+  left: 1.4rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, #DDD5C0 8%, #DDD5C0 92%, transparent);
+}
+@media (min-width: 640px) {
+  .stepper-line { left: 1.9rem; }
+}
+
+/* ================= RESPONSIVE SAFETY NET ================= */
+img, svg { max-width: 100%; height: auto; }
+
+.no-scrollbar-x { overflow-x: hidden; }
+
+@media (max-width: 380px) {
+  html { font-size: 15px; }
+}

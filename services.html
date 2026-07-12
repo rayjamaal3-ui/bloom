@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloom &mdash; Psychology with Hannah | A Wellness-Integrated Mental Health Practice</title>
+<meta name="description" content="Bloom is a wellness-integrated mental health practice helping emotionally aware individuals build sustainable balance through evidence-based care and supportive lifestyle guidance.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-sand text-ink font-body antialiased">
+
+<!-- ================= NAV ================= -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-sand/90 backdrop-blur-sm border-b border-sand-line">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 flex items-center justify-between h-16 sm:h-20">
+    <a href="index.html" class="flex items-center gap-2">
+      <img src="images/bloom-logo.png" alt="Bloom" class="logo-mark h-9 w-9 sm:h-10 sm:w-10 object-contain">
+      <span class="font-display text-xl sm:text-2xl text-forest tracking-tight">Bloom</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 lg:gap-10 font-utility text-sm text-ink-soft">
+      <a href="index.html" aria-current="page" class="nav-link text-forest">Home</a>
+      <a href="approach.html" class="nav-link hover:text-forest">Approach</a>
+      <a href="services.html" class="nav-link hover:text-forest">Services</a>
+      <a href="journey.html" class="nav-link hover:text-forest">The Journey</a>
+      <a href="about.html" class="nav-link hover:text-forest">About</a>
+    </nav>
+    <a href="contact.html" class="hidden md:inline-flex btn-primary !py-2.5 !px-6 !text-sm">Begin a Conversation</a>
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-forest p-1" aria-label="Toggle menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-sand border-b border-sand-line px-4 sm:px-6">
+    <div class="flex flex-col gap-4 py-6 font-utility text-sm">
+      <a href="index.html" class="text-forest">Home</a>
+      <a href="approach.html" class="text-ink-soft">Approach</a>
+      <a href="services.html" class="text-ink-soft">Services</a>
+      <a href="journey.html" class="text-ink-soft">The Journey</a>
+      <a href="about.html" class="text-ink-soft">About</a>
+      <a href="contact.html" class="btn-primary !py-2.5 !px-6 !text-sm justify-center mt-2">Begin a Conversation</a>
+    </div>
+  </div>
+</header>
+
+<main class="no-scrollbar-x">
+  <!-- ================= HERO (cinematic scene) ================= -->
+  <section class="scene scene-light scene-vignette relative pt-28 pb-20 sm:pt-40 sm:pb-28 md:pt-52 md:pb-40">
+    <div class="glow-blob w-64 h-64 sm:w-96 sm:h-96 bg-clay/40 -right-16 -top-10 sm:-right-24 sm:-top-20" aria-hidden="true"></div>
+    <div class="glow-blob w-56 h-56 sm:w-80 sm:h-80 bg-sage/40 -left-16 bottom-0 sm:-left-24" aria-hidden="true"></div>
+
+    <!-- Bloom rings, signature visual motif -->
+    <div class="pointer-events-none absolute right-[-8rem] top-6 sm:-right-32 sm:top-10 md:right-[-4rem] md:top-0 opacity-60 sm:opacity-70" aria-hidden="true">
+      <svg class="w-[22rem] h-[22rem] sm:w-[32rem] sm:h-[32rem] md:w-[42rem] md:h-[42rem] animate-breathe" viewBox="0 0 500 500" fill="none">
+        <circle cx="150" cy="260" r="60" stroke="#2E4635" stroke-width="1" opacity="0.5"/>
+        <circle cx="150" cy="260" r="110" stroke="#4A6B57" stroke-width="1" opacity="0.4"/>
+        <circle cx="150" cy="260" r="165" stroke="#97A98C" stroke-width="1" opacity="0.35"/>
+        <circle cx="150" cy="260" r="220" stroke="#C3CDB9" stroke-width="1" opacity="0.3"/>
+        <circle cx="150" cy="260" r="270" stroke="#DDD5C0" stroke-width="1" opacity="0.25"/>
+      </svg>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 md:px-10">
+      <p class="reveal font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-forest-light mb-5 sm:mb-6">A Wellness&nbsp;&mdash;&nbsp;Integrated Mental Health Practice</p>
+      <h1 class="reveal font-display text-[2.5rem] leading-[1.1] sm:text-5xl md:text-6xl sm:leading-[1.08] text-forest max-w-3xl">
+        Sustainable wellbeing<br class="hidden sm:block"> for everyday life.
+      </h1>
+      <p class="reveal max-w-xl mt-6 sm:mt-8 text-base sm:text-lg text-ink-soft leading-relaxed">
+        Mental health should feel calm, steady, and naturally woven into daily living &mdash; not distant, reactive, or trend-driven. Bloom exists where clinical depth meets real-life living.
+      </p>
+      <div class="reveal mt-8 sm:mt-10 flex flex-col xs:flex-row flex-wrap gap-3 sm:gap-4">
+        <a href="contact.html" class="btn-primary w-full xs:w-auto">Begin a Conversation</a>
+        <a href="approach.html" class="btn-secondary w-full xs:w-auto">Explore Our Approach</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BELIEF STRIP ================= -->
+  <section class="reveal border-y border-sand-line bg-sand-deep/60">
+    <div class="max-w-4xl mx-auto px-5 sm:px-6 md:px-10 py-12 sm:py-14 text-center">
+      <div class="eyebrow-flanked mb-6">
+        <span class="hairline"></span>
+        <span class="sprig">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M12 3c0 6-3 8-3 12a3 3 0 006 0c0-4-3-6-3-12z"/><path d="M12 10c-2 0-4 1-5 3M12 10c2 0 4 1 5 3"/></svg>
+        </span>
+        <span class="hairline"></span>
+      </div>
+      <p class="signature-line text-xl sm:text-2xl md:text-3xl text-forest leading-relaxed">
+        &ldquo;Mental health care that belongs in everyday life as a lifestyle, not only inside therapy rooms.&rdquo;
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= MESSAGING PILLARS ================= -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-16 sm:py-24 md:py-32">
+    <div class="reveal max-w-2xl mb-10 sm:mb-16">
+      <p class="font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-clay mb-4">What We Believe</p>
+      <h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-forest">Four ideas guide every session.</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-px bg-sand-line">
+      <article class="reveal bg-sand p-7 sm:p-10 md:p-12">
+        <span class="font-display italic text-forest-light text-sm">Everyday Care</span>
+        <h3 class="font-display text-lg sm:text-xl text-forest mt-3 mb-3 sm:mb-4">Mental Health as Everyday Care</h3>
+        <p class="text-sm sm:text-base text-ink-soft leading-relaxed">Wellbeing is something we nurture gently each day, not something we search for only in difficult moments.</p>
+      </article>
+      <article class="reveal bg-sand p-7 sm:p-10 md:p-12">
+        <span class="font-display italic text-forest-light text-sm">Real Integration</span>
+        <h3 class="font-display text-lg sm:text-xl text-forest mt-3 mb-3 sm:mb-4">Integration That Feels Real</h3>
+        <p class="text-sm sm:text-base text-ink-soft leading-relaxed">Lasting change grows when insight, supportive habits, and compassionate care come together in everyday life.</p>
+      </article>
+      <article class="reveal bg-sand p-7 sm:p-10 md:p-12">
+        <span class="font-display italic text-forest-light text-sm">Steady Pace</span>
+        <h3 class="font-display text-lg sm:text-xl text-forest mt-3 mb-3 sm:mb-4">Slow, Steady, Sustainable</h3>
+        <p class="text-sm sm:text-base text-ink-soft leading-relaxed">We value progress that is calm, consistent, and enduring over quick fixes or dramatic promises.</p>
+      </article>
+      <article class="reveal bg-sand p-7 sm:p-10 md:p-12">
+        <span class="font-display italic text-forest-light text-sm">Whole Person</span>
+        <h3 class="font-display text-lg sm:text-xl text-forest mt-3 mb-3 sm:mb-4">Human Before Clinical</h3>
+        <p class="text-sm sm:text-base text-ink-soft leading-relaxed">Every person is more than a diagnosis. We listen to stories, relationships, and lived experience first, then offer care that honors the whole individual.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= DIFFERENTIATION (dark cinematic scene) ================= -->
+  <section class="scene scene-dark text-sand py-16 sm:py-24 md:py-32">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 relative z-10 grid sm:grid-cols-2 gap-10 sm:gap-14">
+      <div class="reveal">
+        <p class="font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-sage-soft mb-4">We Are Not</p>
+        <ul class="space-y-3 sm:space-y-4 font-display text-lg sm:text-xl md:text-2xl leading-snug">
+          <li class="flex gap-3 sm:gap-4"><span class="text-clay-soft">&mdash;</span>A crisis-only therapy center</li>
+          <li class="flex gap-3 sm:gap-4"><span class="text-clay-soft">&mdash;</span>A motivational wellness trend</li>
+          <li class="flex gap-3 sm:gap-4"><span class="text-clay-soft">&mdash;</span>A quick-fix coaching service</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <p class="font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-sage-soft mb-4">We Are</p>
+        <ul class="space-y-3 sm:space-y-4 font-display text-lg sm:text-xl md:text-2xl leading-snug">
+          <li class="flex gap-3 sm:gap-4"><span class="text-sage-soft">+</span>Clinically grounded</li>
+          <li class="flex gap-3 sm:gap-4"><span class="text-sage-soft">+</span>Emotionally warm</li>
+          <li class="flex gap-3 sm:gap-4"><span class="text-sage-soft">+</span>Integrated with real life</li>
+          <li class="flex gap-3 sm:gap-4"><span class="text-sage-soft">+</span>Focused on long-term wellbeing</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MIND BODY SPIRIT TEASER (real artwork, arch frame) ================= -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-16 sm:py-24 md:py-32 grid md:grid-cols-2 gap-10 sm:gap-16 items-center">
+    <div class="reveal order-2 md:order-1 flex flex-col items-center">
+      <div class="arch-frame w-56 sm:w-72 md:w-full max-w-sm">
+        <div class="arch-frame__inner aspect-[3/4]">
+          <img src="images/mind-body-spirit.jpg" alt="Concentric rings illustrating the Mind, Body, Spirit framework: You, Wellness, Balance, Energy, Living" loading="lazy">
+        </div>
+      </div>
+      <p class="plaque font-utility text-[11px] tracking-eyebrow uppercase text-ink-faint">The Mind &middot; Body &middot; Spirit Framework</p>
+    </div>
+    <div class="reveal order-1 md:order-2">
+      <p class="font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-clay mb-4">Mind &middot; Body &middot; Spirit</p>
+      <h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-forest mb-5 sm:mb-6">You are the foundation.</h2>
+      <p class="text-sm sm:text-base text-ink-soft leading-relaxed mb-7 sm:mb-8">Wellness fuels creativity. Balance enhances productivity. Energy inspires others. Our approach moves outward from you &mdash; through wellness, balance, and energy &mdash; toward a life lived with intention.</p>
+      <a href="approach.html" class="btn-secondary">See the Full Framework</a>
+    </div>
+  </section>
+
+  <!-- ================= JOURNEY TEASER ================= -->
+  <section class="bg-sand-deep/60 border-y border-sand-line py-16 sm:py-24 md:py-32">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 md:px-10">
+      <div class="reveal max-w-2xl mb-10 sm:mb-16">
+        <p class="font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-clay mb-4">From First Contact to Closure</p>
+        <h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-forest">A journey designed to feel safe, clear, and supportive.</h2>
+      </div>
+      <div class="reveal grid grid-cols-2 sm:grid-cols-5 gap-6 sm:gap-4">
+        <div class="text-center sm:text-left">
+          <span class="font-display text-2xl sm:text-3xl text-sage">01</span>
+          <p class="mt-2 text-xs sm:text-sm text-ink-soft">Initial Inquiry</p>
+        </div>
+        <div class="text-center sm:text-left">
+          <span class="font-display text-2xl sm:text-3xl text-sage">02</span>
+          <p class="mt-2 text-xs sm:text-sm text-ink-soft">Intake &amp; Understanding</p>
+        </div>
+        <div class="text-center sm:text-left">
+          <span class="font-display text-2xl sm:text-3xl text-sage">03</span>
+          <p class="mt-2 text-xs sm:text-sm text-ink-soft">Collaborative Care Plan</p>
+        </div>
+        <div class="text-center sm:text-left">
+          <span class="font-display text-2xl sm:text-3xl text-sage">04</span>
+          <p class="mt-2 text-xs sm:text-sm text-ink-soft">Ongoing Therapy &amp; Wellness</p>
+        </div>
+        <div class="text-center sm:text-left">
+          <span class="font-display text-2xl sm:text-3xl text-sage">05</span>
+          <p class="mt-2 text-xs sm:text-sm text-ink-soft">Review &amp; Closure</p>
+        </div>
+      </div>
+      <a href="journey.html" class="reveal inline-flex mt-10 sm:mt-14 btn-secondary">Walk Through the Journey</a>
+    </div>
+  </section>
+
+  <!-- ================= SIGNATURE LINE ================= -->
+  <section class="scene scene-light py-20 sm:py-28 md:py-36">
+    <div class="glow-blob w-56 h-56 sm:w-80 sm:h-80 bg-clay/30 left-1/2 -translate-x-1/2 -top-10" aria-hidden="true"></div>
+    <div class="reveal relative z-10 max-w-3xl mx-auto px-5 sm:px-6 text-center">
+      <p class="signature-line text-2xl sm:text-3xl md:text-4xl text-forest leading-snug">
+        Wellness is not a trend, it is a timeless investment in yourself.
+      </p>
+      <p class="mt-4 font-utility text-ink-soft">Make it a lifestyle.</p>
+    </div>
+  </section>
+
+  <!-- ================= SOFT CONVERSION CTA ================= -->
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 md:px-10 pb-16 sm:pb-28 md:pb-36">
+    <div class="reveal scene scene-dark rounded-3xl px-6 py-14 sm:px-8 sm:py-16 md:p-20 text-center text-sand">
+      <p class="relative z-10 font-utility text-[11px] sm:text-xs tracking-eyebrow uppercase text-sage-soft mb-4">A Safe First Step</p>
+      <h2 class="relative z-10 font-display text-2xl sm:text-3xl md:text-4xl mb-6 max-w-xl mx-auto">Reaching out is not a diagnosis. It is a conversation.</h2>
+      <p class="relative z-10 max-w-xl mx-auto text-sm sm:text-base text-sand/80 leading-relaxed mb-8 sm:mb-10">Your first message is met with warmth, not assessment. We'll help you understand your options and take things at your own pace.</p>
+      <a href="contact.html" class="relative z-10 inline-flex items-center gap-2 bg-sand text-forest px-8 py-3.5 rounded-full font-utility text-sm hover:bg-white transition-colors">Begin a Conversation</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-sand-line relative overflow-hidden">
+  <img src="images/bloom-logo.png" alt="" aria-hidden="true" class="logo-watermark w-72 sm:w-96 -right-10 -bottom-16 sm:-right-16">
+  <div class="relative max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 grid sm:grid-cols-2 md:grid-cols-4 gap-10 sm:gap-12">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-2 mb-4">
+        <img src="images/bloom-logo.png" alt="" aria-hidden="true" class="logo-mark h-8 w-8 object-contain">
+        <p class="font-display text-2xl text-forest">Bloom</p>
+      </div>
+      <p class="text-sm text-ink-soft max-w-xs leading-relaxed">A wellness-integrated mental health practice helping emotionally aware individuals build sustainable balance.</p>
+    </div>
+    <div>
+      <p class="font-utility text-[11px] tracking-eyebrow uppercase text-ink-faint mb-4">Explore</p>
+      <ul class="space-y-3 text-sm text-ink-soft">
+        <li><a href="approach.html" class="hover:text-forest">Approach</a></li>
+        <li><a href="services.html" class="hover:text-forest">Services</a></li>
+        <li><a href="journey.html" class="hover:text-forest">The Journey</a></li>
+        <li><a href="about.html" class="hover:text-forest">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-utility text-[11px] tracking-eyebrow uppercase text-ink-faint mb-4">A Note on Safety</p>
+      <p class="text-sm text-ink-soft leading-relaxed">Bloom does not provide emergency or crisis intervention. If you are in crisis, please contact your local emergency services or a crisis line in your area.</p>
+    </div>
+  </div>
+  <div class="hairline"></div>
+  <div class="relative max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-ink-faint">
+    <p>&copy; <span id="year"></span> Bloom &mdash; Psychology with Hannah. All rights reserved.</p>
+    <p>Website structure &amp; copy grounded in the Bloom Brand &amp; Service Frameworks.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
